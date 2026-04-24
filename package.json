@@ -1,0 +1,9 @@
+{
+  "name": "this-moment-world",
+  "version": "1.0.0",
+  "description": "今この瞬間の世界 - App #57 of 100 Web Apps Challenge",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
